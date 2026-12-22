@@ -11,17 +11,21 @@ Smarty Pill is a student-developed health technology concept exploring how an ac
 ---
 
 
-## Visual previews
+## Original HK403 presentation visuals
 
-These portfolio visuals are redesigned to reflect the original HK403 presentation: the navy-and-cyan visual identity, seven detachable color-coded daily compartments, the organizer's front display and controls, and the companion app's medication schedule, reminders, caregiver access, and medication log. They are concept illustrations based on the presentation, not photographs or screenshots of a manufactured device.
+The following images are taken directly from the original HK403 Smarty Pill presentation, showing the team's product concept, proposed hardware and app features, and the user journey.
 
-### Smarty Pill organizer concept
+### Product design
 
-![Smarty Pill organizer concept](screenshots/homepage-preview.svg)
+![Original Smarty Pill product design from HK403 presentation](screenshots/smarty-slide-7.jpg)
 
 ### Hardware and companion app features
 
-![Smarty Pill hardware and companion app features](screenshots/features-preview.svg)
+![Original Smarty Pill hardware and companion app features from HK403 presentation](screenshots/smarty-slide-8.jpg)
+
+### User journey: a day in Johnny's life
+
+![Original Smarty Pill Johnny user journey from HK403 presentation](screenshots/smarty-slide-9.jpg)
 
 ## The problem
 
@@ -91,19 +95,9 @@ No build tools or package installation are required.
 
 Or visit the live site: https://hanvitaramineni.github.io/smarty-pill/
 
-## Screenshots
+## Additional visual previews
 
-Visit the [live website](https://hanvitaramineni.github.io/smarty-pill/) to view the current interface. To add screenshots to this repository, create a `screenshots/` folder and add captures of:
-- The homepage and product overview.
-- The proposed feature grid.
-- The companion app preview.
-- The interactive schedule demo.
-
-Then embed them here using Markdown image links, for example:
-
-```md
-![Smarty Pill homepage](screenshots/homepage.png)
-```
+The redesigned concept illustrations are also available in the [`screenshots/` folder](screenshots/).
 
 ## Future opportunities
 
