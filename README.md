@@ -13,15 +13,15 @@ Smarty Pill is a student-developed health technology concept exploring how an ac
 
 ## Visual previews
 
-The following portfolio previews illustrate the website's visual direction and key sections. They are SVG assets stored in this repository; open the [live website](https://hanvitaramineni.github.io/smarty-pill/) for the actual interactive experience.
+These portfolio visuals are redesigned to reflect the original HK403 presentation: the navy-and-cyan visual identity, seven detachable color-coded daily compartments, the organizer's front display and controls, and the companion app's medication schedule, reminders, caregiver access, and medication log. They are concept illustrations based on the presentation, not photographs or screenshots of a manufactured device.
 
-### Homepage
+### Smarty Pill organizer concept
 
-![Smarty Pill homepage visual preview](screenshots/homepage-preview.svg)
+![Smarty Pill organizer concept](screenshots/homepage-preview.svg)
 
-### Product features
+### Hardware and companion app features
 
-![Smarty Pill product features visual preview](screenshots/features-preview.svg)
+![Smarty Pill hardware and companion app features](screenshots/features-preview.svg)
 
 ## The problem
 
