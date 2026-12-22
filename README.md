@@ -10,6 +10,19 @@ Smarty Pill is a student-developed health technology concept exploring how an ac
 
 ---
 
+
+## Visual previews
+
+The following portfolio previews illustrate the website's visual direction and key sections. They are SVG assets stored in this repository; open the [live website](https://hanvitaramineni.github.io/smarty-pill/) for the actual interactive experience.
+
+### Homepage
+
+![Smarty Pill homepage visual preview](screenshots/homepage-preview.svg)
+
+### Product features
+
+![Smarty Pill product features visual preview](screenshots/features-preview.svg)
+
 ## The problem
 
 Medication routines can become difficult to manage when people have multiple prescriptions, different dose times, confusing instructions, or difficulty opening traditional containers. The HK403 project focused on the needs of an older adult who lives independently and values maintaining that independence.
